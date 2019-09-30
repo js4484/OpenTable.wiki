@@ -68,6 +68,6 @@
 | `created_at` | datetime     |   not null|
 | `updated_at` | datetime      |   not null|
 
-* index on `[:restaurant_id, :user_id], unique: true`
+* index on `[:restaurant_id, :user_id, :date], unique: true`
 * `user_id` references `users`
 * `restaurant_id` references `restaurants`
