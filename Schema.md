@@ -62,6 +62,9 @@
 | `restaurant_id`      | integer     |  not null, indexed, foreign key |
 | `user_id` | integer     |   not null, indexed, foreign key|
 | `date`      | string      |   not null |
+| `party_size`      | integer      |   not null |
+| `occasion` | string     |   |
+| `requests` | text      |   |
 | `created_at` | datetime     |   not null|
 | `updated_at` | datetime      |   not null|
 
