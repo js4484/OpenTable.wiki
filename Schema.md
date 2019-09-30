@@ -39,7 +39,7 @@
 | `description`      | text      |   |
 | `created_at` | datetime     |   not null|
 | `updated_at` | datetime      |   not null|
-* index on `[:restaurant_id, :user_ud], unique: true`
+* index on `[:restaurant_id, :user_id], unique: true`
 * `user_id` references `users`
 * `restaurant_id` references `restaurants`
 
@@ -65,6 +65,6 @@
 | `created_at` | datetime     |   not null|
 | `updated_at` | datetime      |   not null|
 
-* index on `[:restaurant_id, :user_ud], unique: true`
+* index on `[:restaurant_id, :user_id], unique: true`
 * `user_id` references `users`
 * `restaurant_id` references `restaurants`
