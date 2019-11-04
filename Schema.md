@@ -21,12 +21,27 @@
 | `name`      | string     |  not null, indexed |
 | `phone_number` |string      |   not null, indexed, unique |
 | `menu`      | json      |   not null |
-| `restaurant_details`      | json      |   not null |
+| `description`      | text      |   not null |
+| `cross_street`      | string      |   not null |
+| `neighborhood`      | string      |   not null |
+| `hours_of_operation`      | string      |   not null |
+| `cuisine`      | string      |   not null |
+| `dining_style`      | string      |   not null |
+| `dress_code`      | string      |   not null |
+| `parking_details`      | string      |   not null |
+| `public_transit`      | string      |   not null |
+| `payment_options`      | string      |   not null |
+| `executive_chef`      | string      |   not null |
+| `additional_tags`      | array      |   not null |
+| `phone_number`      | string      |   not null |
+| `private_party_facilities`      | string      |    |
+| `private_party_contact`      | string      |    |
+| `gift_card`      | boolean      |   not null, default false |
+| `catering`      | string      |   |
+| `website`      | string      |   not null |
 | `created_at` | datetime     |   not null|
 | `updated_at` | datetime      |   not null|
 * index on `[:phone_number, :name], unique: true`
-
-
 
 
 ## `ratings/reviews`
@@ -35,7 +50,10 @@
 | `id`      | integer | not null, primary key |
 | `restaurant_id`      | integer     |  not null, indexed, foreign key |
 | `user_id` | integer     |   not null, indexed, foreign key|
-| `rating` | json      |   not null |
+| `overall` | integer      |   not null |
+| `food` | integer      |   not null |
+| `service` | integer      |   not null |
+| `ambiance` | integer      |   not null |
 | `description`      | text      |   |
 | `created_at` | datetime     |   not null|
 | `updated_at` | datetime      |   not null|
